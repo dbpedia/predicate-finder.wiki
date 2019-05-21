@@ -1,4 +1,4 @@
-# GSoC 2019: Predicate Finder
+
 
 **Predicate Detection using Word Embeddings for Question Answering over Linked Data**\
 **Student:** Yajing Bian\
