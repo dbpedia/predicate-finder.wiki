@@ -1,9 +1,9 @@
-Week1### 
+### Week1
 
 · Implement named entity recognition and entity linking step.
 · Learn to extract data from DBpedia and get familiar with PyTorch.
 
-Week2
+### Week2
 
 pre-train the word representation and relation embedding in two ways, which are introduced in 4.2.2.
 
