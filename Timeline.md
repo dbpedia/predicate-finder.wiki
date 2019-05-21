@@ -1,15 +1,15 @@
-This page will be updated against actual conditions.\ 
+This page will be updated against actual conditions.
 
 ### Community Bonding Period (May 6th to May 26th)
 
-* Have a meeting with mentors and understand the considerations.\
-* Introduce myself in Slack channel.\
-* Create GitHub repository and set to work on Wiki page.\
+* Have a meeting with mentors and understand the considerations.
+* Introduce myself in Slack channel.
+* Create GitHub repository and set to work on Wiki page.
 
 ### Week1 (May 27th to June 2nd)
 
-* Implement named entity recognition and entity linking step.\
-* Learn to extract data from DBpedia and get familiar with PyTorch.\
+* Implement named entity recognition and entity linking step.
+* Learn to extract data from DBpedia and get familiar with PyTorch.
 
 ### Week2 (June 3rd to June 9th)
 
