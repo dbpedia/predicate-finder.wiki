@@ -1,6 +1,6 @@
 ### Week1 (March 27th to June 2nd)
 
-· Implement named entity recognition and entity linking step.
+· Implement named entity recognition and entity linking step.\
 · Learn to extract data from DBpedia and get familiar with PyTorch.
 
 ### Week2 (June 3rd to June 9th)
