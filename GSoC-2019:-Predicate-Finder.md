@@ -2,7 +2,7 @@
 
 **Predicate Detection using Word Embeddings for Question Answering over Linked Data**\
 **Student:** Yajing Bian\
-**Mentors:** Ricardo Usbeck, Rricha Jalota, Ram G Athreya\
+**Mentors:** Ram G Athreya, Rricha Jalota, Ricardo Usbeck\
 **Proposal:** [Predicate Finder](https://summerofcode.withgoogle.com/serve/5527864630312960/)
 
 ## Project Description
