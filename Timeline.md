@@ -8,12 +8,14 @@ This page will be updated against actual conditions.
 
 ### Week1 (May 27th to June 2nd)
 
-* Implement named entity recognition and entity linking step.
+* Obtain pre-trained word embedding by using PyTorch-NLP package, including both FastText and GloVe. 
+* Try to filter queries using the number of parameters in SPARQL template as a first attempt.
+* Implement named entity recognition and entity linking step using queries obtained from the above part.
 * Learn to extract data from DBpedia and get familiar with PyTorch.
 
 ### Week2 (June 3rd to June 9th)
 
-pre-train the word representation and relation embedding in two ways, which are introduced in 4.2.2.
+To be continued, probably bring forward the plan of following weeks like aiming at MGNN.
 
 ### Week3
 
