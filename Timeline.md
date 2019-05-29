@@ -4,18 +4,24 @@ This page will be updated against actual conditions.
 
 * Have a meeting with mentors and understand the considerations.
 * Introduce myself in Slack channel.
-* Create GitHub repository and set to work on Wiki page.
+* Create GitHub repository.
+* Set to work on Wiki page.
 
 ### Week1 (May 27th to June 2nd)
 
 * Obtain pre-trained word embedding by using PyTorch-NLP package, including both FastText and GloVe. 
-* Try to filter queries using the number of parameters in SPARQL template as a first attempt.
+* Filter queries using the number of parameters in SPARQL template as a first attempt.
 * Implement named entity recognition and entity linking step using queries obtained from the above part.
-* Learn to extract data from DBpedia and get familiar with PyTorch.
+* Create a demo of data extracting, which is to find all the predicates of a given entity from DBpedia.
+* Add .gitignore file and a script for dataset downloading.
 
 ### Week2 (June 3rd to June 9th)
 
 To be continued, probably bring forward the plan of following weeks like aiming at MGNN.
+
+* Complete the semantic part of query encoding step, which considers every query as a word sequence and obtain its embedding using a LSTM sequence.
+* Obtain syntactic tree of queries.
+* Convert syntactic tree of every query into a word sequence representing its syntactic structure.
 
 ### Week3
 
