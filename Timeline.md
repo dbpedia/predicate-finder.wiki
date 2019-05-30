@@ -28,8 +28,8 @@ To be continued, probably bring forward the plan of following weeks like aiming 
 Complete the query part of MGNN.
 
 ### Week4 
-
-Complete the predicate part of MGNN and run the whole model.
+1. Complete the predicate part of MGNN and run the whole model.
+2. Have a basic first level evaluation of the entire system to establish a benchmark to improve upon in further weeks.
 
 ### Week5
 
