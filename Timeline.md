@@ -17,15 +17,17 @@ This page will be updated against actual conditions.
 
 ### Week2 (June 3rd to June 9th)
 
-To be continued, probably bring forward the plan of following weeks like aiming at MGNN.
-
 * Complete the semantic part of query encoding step, which considers every query as a word sequence and obtain its embedding using a LSTM sequence.
-* Obtain syntactic tree of queries.
-* Convert syntactic tree of every query into a word sequence representing its syntactic structure.
+* Obtain syntactic tree of queries using Stanford Core NLP.
+* Distinguish wh-words in given query using a pre-defined dataset.
+* Convert syntactic tree of every query into a word sequence representing its syntactic structure and obtain its embedding using a LSTM sequence.
 
 ### Week3
 
-Complete the query part of MGNN.
+To be continued
+
+* Implement a structure to obtain hierarchical feature embedding and answer type embedding, but the corresponding data fetching step are not completed yet.
+* Complete a simple structure of MGNN, including training process and testing process. It could return a similarity between given query and a static predicate, for the SPARQL tool reports errors sometimes.
 
 ### Week4 
 1. Complete the predicate part of MGNN and run the whole model.
