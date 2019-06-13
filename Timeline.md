@@ -26,8 +26,8 @@ This page will be updated against actual conditions.
 
 To be continued
 
-* Implement a structure to obtain hierarchical feature embedding and answer type embedding, but the corresponding data fetching step are not completed yet.
-* Complete a simple structure of MGNN, including training process and testing process. It could return a similarity between given query and a static predicate, for the SPARQL tool reports errors sometimes.
+* Implement a structure to obtain hierarchical feature embedding and answer type embedding, but the corresponding data fetching step has not completed yet.
+* Complete a simple structure of MGNN, including training process and testing process. Input a query, the program could return a similarity between given query and a static predicate, for the SPARQL tool reports error sometimes.
 
 ### Week4 
 1. Complete the predicate part of MGNN and run the whole model.
