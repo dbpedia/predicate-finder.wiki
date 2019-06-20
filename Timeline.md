@@ -23,9 +23,6 @@ This page will be updated against actual conditions.
 * Convert syntactic tree of every query into a word sequence representing its syntactic structure and obtain its embedding using a LSTM sequence.
 
 ### Week3
-
-To be continued
-
 * Implement a structure to obtain hierarchical feature embedding and answer type embedding, but the corresponding data fetching step has not completed yet.
 * Complete a simple structure of MGNN, including training process and testing process. Input a query, the program could return a similarity between given query and a static predicate, for the SPARQL tool reports error sometimes.
 
