@@ -30,12 +30,12 @@ To be continued
 * Complete a simple structure of MGNN, including training process and testing process. Input a query, the program could return a similarity between given query and a static predicate, for the SPARQL tool reports error sometimes.
 
 ### Week4 
-1. Complete the predicate part of MGNN and run the whole model.
-2. Have a basic first level evaluation of the entire system to establish a benchmark to improve upon in further weeks.
+* Complete the predicate part of MGNN and run the whole model.
+* Have a basic first level evaluation of the entire system to establish a benchmark to improve upon in further weeks.
 
 ### Week5
-
-Obtain the features mentioned in 4.2.3 except “Question-Relation Embedding Similarity”.
+* Include the ability to query and get the final result so that basic end-to-end evaluation is possible
+* Obtain the features mentioned in 4.2.3 except “Question-Relation Embedding Similarity”.
 
 ### Week6
 
