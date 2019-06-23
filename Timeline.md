@@ -11,7 +11,7 @@ This page will be updated against actual conditions.
 
 * Obtain pre-trained word embedding by using PyTorch-NLP package, including both FastText and GloVe. 
 * Filter queries using the number of parameters in SPARQL template as a first attempt.
-* Implement named entity recognition and entity linking step using queries obtained from the above part.
+* Implement named entity recognition and entity linking step using queries obtained from the above part 
 * Create a demo of data extracting, which is to find all the predicates of a given entity from DBpedia.
 * Add .gitignore file and a script for dataset downloading.
 
@@ -20,15 +20,23 @@ This page will be updated against actual conditions.
 * Complete the semantic part of query encoding step, which considers every query as a word sequence and obtain its embedding using a LSTM sequence.
 * Obtain syntactic tree of queries using Stanford Core NLP.
 * Distinguish wh-words in given query using a pre-defined dataset.
-* Convert syntactic tree of every query into a word sequence representing its syntactic structure and obtain its embedding using a LSTM sequence.
+* Convert syntactic tree of every query into a word sequence representing its syntactic structure, which considers wh-word and entity as its starting point and end point.
+* Obtain syntactic embedding using a LSTM sequence.
 
 ### Week3
-* Implement a structure to obtain hierarchical feature embedding and answer type embedding, but the corresponding data fetching step has not completed yet.
-* Complete a simple structure of MGNN, including training process and testing process. Input a query, the program could return a similarity between given query and a static predicate, for the SPARQL tool reports error sometimes.
+* Observe Lc-QuAD dataset and select the queries with template 1, 2, 101, 151, 152 as our aiming data in the first period. Meanwhile, modify query filter based on templates rather than parameter numbers.
+* Implement a structure to obtain hierarchical feature embedding and answer type embedding, but the corresponding data acquisition has not completed yet.
+* Complete a simple structure of MGNN, including training process and testing process. Input a query, the program could return a series of <entity, predicate> pair and its corresponding similarity score. For the SPARQL tool reports error sometimes, we use a static predicate as test data.
 
 ### Week4 
-* Complete the predicate part of MGNN and run the whole model.
-* Have a basic first level evaluation of the entire system to establish a benchmark to improve upon in further weeks.
+* Complete the hierarchical feature acquiring step.
+* Remove feature "answer type".
+* Add a module enables GPU training.
+* Add several exception-handling method to improve robustness.
+* Parse the given dataset LC-QuAD: Observe these five templates separately to extract golden pairs.
+* Modify the model testing approach to read data automatically from files.
+* Run the whole model and store result into a CSV file, which includes input query, the most likely pair and its similarity score. 
+
 
 ### Week5
 * Include the ability to query and get the final result so that basic end-to-end evaluation is possible
