@@ -23,12 +23,12 @@ This page will be updated against actual conditions.
 * Convert syntactic tree of every query into a word sequence representing its syntactic structure, which considers wh-word and entity as its starting point and end point.
 * Obtain syntactic embedding using a LSTM sequence.
 
-### Week3
+### Week3 (June 10th to June 16th)
 * Observe Lc-QuAD dataset and select the queries with template 1, 2, 101, 151, 152 as our aiming data in the first period. Meanwhile, modify query filter based on templates rather than parameter numbers.
 * Implement a structure to obtain hierarchical feature embedding and answer type embedding, but the corresponding data acquisition has not completed yet.
 * Complete a simple structure of MGNN, including training process and testing process. Input a query, the program could return a series of <entity, predicate> pair and its corresponding similarity score. For the SPARQL tool reports error sometimes, we use a static predicate as test data.
 
-### Week4 
+### Week4 (June 17th to June 23rd)
 * Complete the hierarchical feature acquiring step.
 * Remove feature "answer type".
 * Add a module enables GPU training.
@@ -38,7 +38,7 @@ This page will be updated against actual conditions.
 * Run the whole model and store result into a CSV file, which includes input query, the most likely pair and its similarity score. 
 
 
-### Week5
+### Week5 (June 24th to June 30th)
 * Include the ability to query and get the final result so that basic end-to-end evaluation is possible
 * Obtain the features mentioned in 4.2.3 except “Question-Relation Embedding Similarity”.
 
