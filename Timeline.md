@@ -39,8 +39,10 @@ This page will be updated against actual conditions.
 
 
 ### Week5 (June 24th to June 30th)
-* Include the ability to query and get the final result so that basic end-to-end evaluation is possible
-* Obtain the features mentioned in 4.2.3 except “Question-Relation Embedding Similarity”.
+* Obtain similarity between query and s-p pair using 5 different metrics, which can be considered as input features for XGBoost along with the result of MGNN: Question-Entity Similarity，Question-Relation Embedding Similarity，Question-Predicate Overlap Number，Question-Predicate Jaro-Winkler Distance，Question-Predicted Answer Similarity.
+* Construct entity-predicate pairs of different scores for XGBoost training, such as (right_entity, right_predicate)，(right_entity, wrong_predicate) and so on.
+* Complete the training part of XGBoost model.
+
 
 ### Week6
 
