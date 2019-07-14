@@ -44,13 +44,19 @@ This page will be updated against actual conditions.
 * Complete the training part of XGBoost model.
 
 
-### Week6
+### Week6 (July 1st to July 7th)
 
-Label the training data used for joint inference step.
+* Generate a set of candidate s-p pairs for each query.
+* Calculate 6 kinds of similarities between each query and its s-p pairs, which will be generated in LIBSVM format.
+* Complete the testing part of XGBoost model and predict the best s-p pair for each query.
+* Modify the approach to storing and loading model.
+* Modify the data extracting interface, which allows us to obtain XGBoost features directly.
 
-### Week7
+### Week7 (July 8th to July 14th)
 
-Implement joint inference step described in 4.2.3 and evaluate the performance over simple queries in the datasets mentioned in 6.
+* Adjust parameters of MGNN and XGBoost to improve performance.
+* Make an attempt to split predicates, for instance, convert "isPrimaryTopicOf" into "is Primary Topic Of".
+* Try to add some pre-defined rules to remove common predicates.
 
 ### Week8
 
