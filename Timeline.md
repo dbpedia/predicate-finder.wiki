@@ -64,11 +64,9 @@ This page will be updated against actual conditions.
 * Replace hierarchical feature with type of entity, which encoded as one-hot vector.
 * Replace word-level embedding with pre-trained embedding and compare their performance.
 
-Adjust our model for the best performance.
-
 ### Week9
 
-Complete the question decomposition module.
+* Implement a baseline method, which predict answer by simply consider the similarity between candidate predicate embedding and query embedding.
 
 ### Week10
 
