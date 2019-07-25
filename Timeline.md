@@ -58,7 +58,11 @@ This page will be updated against actual conditions.
 * Make an attempt to split predicates, for instance, convert "isPrimaryTopicOf" into "is Primary Topic Of".
 * Try to add some pre-defined rules to remove common predicates.
 
-### Week8
+### Week8 (July 15th to July 21st)
+
+* Consider both subject and object when collecting candidate entities.
+* Replace hierarchical feature with type of entity, which encoded as one-hot vector.
+* Replace word-level embedding with pre-trained embedding and compare their performance.
 
 Adjust our model for the best performance.
 
