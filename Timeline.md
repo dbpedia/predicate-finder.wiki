@@ -64,7 +64,7 @@ This page will be updated against actual conditions.
 * Replace hierarchical feature with type of entity, which encoded as one-hot vector.
 * Replace word-level embedding with pre-trained embedding and compare their performance.
 
-### Week9
+### Week9 (July 22nd to July 28th)
 
 * Implement a baseline method, which predict answer by simply consider the similarity between candidate predicate embedding and query embedding.
 
