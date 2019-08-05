@@ -66,11 +66,15 @@ This page will be updated against actual conditions.
 
 ### Week9 (July 22nd to July 28th)
 
-* Implement a baseline method, which predict answer by simply consider the similarity between candidate predicate embedding and query embedding.
+* Implement a baseline method, which predict answer by simply consider the similarity between candidate predicate embedding and query embedding. Calculate similarity between candidate predicate and every word in given query, and find the maximum similarity as its score.
+* Add idf feature to avoid interference by common predicates.
 
-### Week10
+### Week10 (July 29th to August 4th)
 
-Label the new training data obtained from complex queries.
+* Replace GloVe embedding with FastText.
+* Entities obtained from entity-linking tool contain special characters like ",+.)(' sometimes. Add escape characters to solve this problem.
+* Calculate 1-gram and 2-gram embedding simultaneously as query representation for a higher tolerance rate.
+* If there exist several entities in a query, calculate similarity score using query words except entities.
 
 ### Week11
 
@@ -79,4 +83,3 @@ Run the system with all the queries and evaluate its performance using GERBIL.
 ### Week12
 
 Sort out all the codes and documents.
-
