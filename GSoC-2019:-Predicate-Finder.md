@@ -20,16 +20,36 @@ Queries can be answered using a SPARQL query with a single triple pattern. Such 
 ### Complex query
 queries involve multiple triples, or COUNT/ASK keywords, or both of them, which exhibit large syntactic and structural variations. Nested relational clauses are also common. Such as ”What was the university of the rugby player who coached the Stanford rugby teams during 1906-1917?”
 ## DataSet
-The specified dataset of our project, LC-QuAD, contains 5000 questions, of which simple queries accounts for 18%.
+The specified dataset of our project, [LC-QuAD](https://github.com/AskNowQA/LC-QuAD), contains 5000 questions, of which simple queries accounts for 18%.
+Reference: Trivedi, Priyansh, et al. ”Lc-quad: A corpus for complex question answering over knowledge graphs.” International Semantic Web Conference. Springer, Cham, 2017.
 
 # Implementation
 Our predicate detecting system could be divided into the following sub-tasks:
-* Entity linking: Execute entity linking to identify a topic entity in the question
+1. **Entity linking**: Execute entity linking to identify a topic entity in the question
 and retrieve top-k candidate entities from DBpedia.
-* Build candidate predicate sets: Employ a predicate detector to predict the potential DBpedia relations that could exist between the entities in the question and the answer entities.
-* Predicate detection: Find the golden predicate(s) of given query from its corresponding candidate sets mentioned above.
+2. **Build candidate predicate sets**: Employ a predicate detector to predict the potential DBpedia relations that could exist between the entities in the question and the answer entities.
+3. **Predicate detection**: Find the golden predicate(s) of given query from its corresponding candidate sets mentioned above.
+The main contribution of this work is to build a predicate detection model, which consists of building a mapping between natural language questions and knowledge base predicates. In addition, a baseline is available for comparison.
 
-
+## Baseline
+### Basic Idea
+![baseline](https://github.com/dbpedia/predicate-finder/blob/master/baseline.png)
+As shown in pic, the baseline process can be divided into following three steps:
+* **Entity linking**: Using existing entity linking tools.
+* **Build candidate predicate sets**: For each top-K candidate entity, we collect all predicates occurring in triples from DBpedia whose subject is given candidate entity. 
+* **Predicate detection**:
+[TAB]1. Remove predicate word(s) from given query, and calculate its 1-gram and 2-gram embedding simultaneously as query representation(QR).
+[TAB]2. For a candidate predicate, its representation(PR) is composed of the word's embedding and its label's embedding. Calculate the similarity between PR and QR, which could be considered as the score S of that predicate.
+[TAB]3. Multiply S and the idf score of predicate. Set this result as its final score.
+[TAB]4. Find the predicate with highest final score if given query is simple. If not, decompose that query and categorize decomposable questions into two types: parallel and nested. When complex questions contain a nested relation clause, execute the sub-questions in order of syntactic dependency. For these sorted sub-questions, the answer of a former question will act as the topic entity of the next sub-question. Repeating the procedure 2, 3 until the predicates of all sub-questions are detected.
+ 
+### How to Operate
+`python baseline.py`
+or
+`python complex_baseline.py`
+## Predicate Detection Model
+Basic Idea
+![The workflow of the joint inference framework for question answering over linked data.](https://github.com/dbpedia/predicate-finder/blob/master/model.png)
 ## Timeline
 [A detailed timeline updated over time](https://github.com/dbpedia/predicate-finder/wiki/Timeline)
 
