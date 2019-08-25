@@ -60,7 +60,10 @@ Use a joint model to find a globally optimal entity-predicate assignment from lo
     5. Question-Predicate Jaro-Winkler Distance. We use the Jaro-Winkler distance between the words in question and the predicate name in DBpedia as a feature.
     6. Question-Predicted Answer Similarity. For each entity-predicate pair, we generate the corresponding query to retrieve the answers, and we use the semantics similarity score between the question and answer entity description as a feature.\
 ![MGNN](https://github.com/dbpedia/predicate-finder/blob/master/mgnn.jpg)
-
+### How to Operate
+`CUDA_VISIBLE_DEVICES=xx python train.py`
+or
+`CUDA_VISIBLE_DEVICES=xx python test.py`
 # Tools and Technologies
 ## Language
 * Python 3.7
