@@ -37,7 +37,7 @@ The main contribution of this work is to build a predicate detection model, whic
 As shown in pic, the baseline process can be divided into following three steps:
 + **Entity linking**: Using existing entity linking tools.
 + **Build candidate predicate sets**: For each top-K candidate entity, we collect all predicates occurring in triples from DBpedia whose subject is given candidate entity. 
-+ **Predicate detection**:
++ **Predicate detection**:\
 [TAB]1. Remove predicate word(s) from given query, and calculate its 1-gram and 2-gram embedding simultaneously as query representation(QR).
 [TAB]2. For a candidate predicate, its representation(PR) is composed of the word's embedding and its label's embedding. Calculate the similarity between PR and QR, which could be considered as the score S of that predicate.
 [TAB]3. Multiply S and the idf score of predicate. Set this result as its final score.
