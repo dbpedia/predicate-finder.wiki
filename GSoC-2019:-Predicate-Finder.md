@@ -48,18 +48,18 @@ As shown in pic, the baseline process can be divided into following three steps:
 or
 `python complex_baseline.py`
 ## Predicate Detection Model
-Basic Idea
+### Basic Idea
 ![The workflow of the joint inference framework for question answering over linked data.](https://github.com/dbpedia/predicate-finder/blob/master/model.png)
 + Consult the entity linking and candidate predicate sets building steps in the chapter "baseline".
 + **Predicate detection**: 
 Use a joint model to find a globally optimal entity-predicate assignment from local predictions. For a given entity-predicate pair, we extract the following features which are passed to the XGBoost ranker as input:
 Question-Entity Similarity. We use the similarity score between the question and entity which returned by DBpedia Spotlight as a feature.
-* Question-Predicate Similarity. We use the similarity score between the question and predicate which returned by the predicate detection module as a feature.
-* Question-Relation Embedding Similarity. We use the similarity score between the question embedding and relation embedding as a feature. The question embeddings are trained by our MGNN model and the relation embeddings are pre-trained by TransE model.
+[TAB]1. Question-Predicate Similarity. We use the similarity score between the question and predicate which returned by the predicate detection module as a feature.
+[TAB]2. Question-Relation Embedding Similarity. We use the similarity score between the question embedding and relation embedding as a feature. The question embeddings are trained by our MGNN model and the relation embeddings are pre-trained by TransE model.
 * Question-Predicate Overlap Number. We use the number of word overlaps be- tween the question and DBpedia predicate name as a feature.
 * Question-Predicate Jaro-Winkler Distance. We use the Jaro-Winkler distance between the words in question and the predicate name in DBpedia as a feature.
 * Question-Predicted Answer Similarity. For each entity-predicate pair, we generate the corresponding query to retrieve the answers, and we use the semantics similarity score between the question and answer entity description as a feature.
-[https://github.com/dbpedia/predicate-finder/blob/master/mgnn.jpg](MGNN)
+![MGNN](https://github.com/dbpedia/predicate-finder/blob/master/mgnn.jpg)
 
 # Tools and Technologies
 ## Language
