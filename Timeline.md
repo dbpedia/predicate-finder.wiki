@@ -76,10 +76,14 @@ This page will be updated against actual conditions.
 * Calculate 1-gram and 2-gram embedding simultaneously as query representation for a higher tolerance rate.
 * If there exist several entities in a query, calculate similarity score using query words except entities.
 
-### Week11
+### Week11 (August 5th to August 11th)
 
-Run the system with all the queries and evaluate its performance using GERBIL.
+* Attempt to use several approaches to scale the weight of idf feature.
+* Attempt to represent predicate using both word embedding and label embedding, which would be used to calculate the similarity between query and given predicate.
+* Modify the Maxpooling layer and predicate part of MGNN, as well as the methods to obtain the quota.
 
-### Week12
+### Week12 (August 12th to August 18th)
 
-Sort out all the codes and documents.
+* Complete the part of decomposing and extracting s-p pair from complex queries.
+* Adapt the model to complex queries by serially executing a set of simple triples.
+* Calculate the accuracy of result of predicting complex queries.
