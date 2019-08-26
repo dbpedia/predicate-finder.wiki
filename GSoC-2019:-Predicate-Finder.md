@@ -4,6 +4,7 @@
 **Student:** Yajing Bian\
 **Mentors:** Ram G Athreya, Rricha Jalota, Ricardo Usbeck\
 **Proposal:** [Predicate Finder](https://summerofcode.withgoogle.com/serve/5527864630312960/)
+**Commit:** [Commit in dev branch](https://github.com/dbpedia/predicate-finder/commits/dev)
 
 # Project Description
 Question answering (QA) approaches allow users to query RDF datasets in natural language, which could be completed via three steps: identifying named entities, detecting predicates and generating SPARQL queries. Aiming on predicate detecting step, this project identifies the KB relations that queries in natural language refers to.
@@ -64,6 +65,17 @@ Use a joint model to find a globally optimal entity-predicate assignment from lo
 `CUDA_VISIBLE_DEVICES=xx python train.py`
 or
 `CUDA_VISIBLE_DEVICES=xx python test.py`
+
+# Evaluation
+## Baseline
+* Simple queries: 0.459
+* Complex queries: 0.327
+
+## Predicate Detection Model
+* Simple queries: 0.172
+* Complex queries: 0.091
+
+
 # Tools and Technologies
 ## Language
 * Python 3.7
